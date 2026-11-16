@@ -23,6 +23,20 @@ A fully reproducible environment is available via Docker:
 
 👉 [minhhn2910/CuEVM-container](https://github.com/minhhn2910/CuEVM-container)
 
+### Citation
+
+If you use CuEVM in your research, please cite our paper, accepted for publication at **IEEE International Conference on Data Engineering (ICDE) 2027**.
+
+**CuEVM: Scaling Smart Contract Execution on GPUs** [Preprint version arXiv:2611.14916](https://arxiv.org/abs/2611.14916)
+
+```bibtex
+@article{ho2026cuevm,
+  title={CuEVM: Scaling Smart Contract Execution on GPUs},
+  author={Ho, Nhut-Minh and Dinh, Tien Tuan Anh and Ta, Quang Trung and Svantes, Fredrik and Xiao, Xiaokui and Ooi, Beng Chin},
+  journal={arXiv preprint arXiv:2611.14916},
+  year={2026}
+}
+```
 
 ## Build
 
